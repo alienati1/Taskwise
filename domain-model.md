@@ -456,17 +456,6 @@ erDiagram
 
 ### 3.2 TYPE 类
 
-| 字段 | 码值 |
-|---|---|
-| `USER_TYPE` | `INTERNAL` 内部成员、`EXTERNAL` 外部成员、`SYSTEM` 系统账号 |
-| `RELEASE_TYPE` | `MAJOR` 大版本、`MINOR` 小版本、`PATCH` 补丁、`HOTFIX` 紧急修复 |
-| `TICKET_TYPE` | `INCIDENT` 故障、`CONSULTATION` 咨询、`FEATURE_REQUEST` 功能请求、`IMPROVEMENT` 优化建议、`OTHER` 其他 |
-| `REQUIREMENT_TYPE` | `FUNCTIONAL` 功能、`NON_FUNCTIONAL` 非功能、`TECHNICAL` 技术、`COMPLIANCE` 合规 |
-| `STORY_TYPE` | `FEATURE` 新功能、`IMPROVEMENT` 优化、`TECHNICAL` 技术故事、`SPIKE` 技术预研 |
-| `TASK_TYPE` | `DEVELOPMENT` 开发、`TESTING` 测试、`DESIGN` 设计、`DOCUMENTATION` 文档、`OPERATION` 运维、`OTHER` 其他 |
-| `TEST_CASE_TYPE` | `FUNCTIONAL` 功能、`REGRESSION` 回归、`PERFORMANCE` 性能、`SECURITY` 安全、`COMPATIBILITY` 兼容性 |
-| `BUG_TYPE` | `FUNCTIONAL` 功能、`UI` 界面、`PERFORMANCE` 性能、`SECURITY` 安全、`COMPATIBILITY` 兼容性、`DATA` 数据 |
-
 `TICKET_TYPE` 不使用 `BUG`,因为缺陷现在是独立实体,避免两处混淆。
 
 ### 3.3 STATUS 类
