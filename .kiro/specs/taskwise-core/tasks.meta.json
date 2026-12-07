@@ -1,0 +1,949 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 初始化 Spring Boot 工程与公共基础": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795669667452
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795669683365
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795669776966
+      }
+    ],
+    "1.2 编写 Flyway 迁移 V1:组织、用户与项目基础表": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795669667785
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795669841326
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795670579696
+      }
+    ],
+    "1.3 编写 Flyway 迁移 V2:研发对象与关联表": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795669669321
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795669842098
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795670676129
+      }
+    ],
+    "1.4 编写 Flyway 迁移 V3:配置、日志、通知与附件表及默认种子数据": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795669669473
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795669842686
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795670579835
+      }
+    ],
+    "2.1 实现审计、乐观锁与软删除基类": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795669669610
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795669843454
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795670580198
+      }
+    ],
+    "2.3 实现只追加表保护": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795669669750
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795670681308
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795670907862
+      }
+    ],
+    "2.5 实现逻辑删除与多态关联级联软删除服务": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795669669949
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795670681431
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795670908081
+      }
+    ],
+    "2.8 实现 JSON 字段编解码组件": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795669670093
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795669843894
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795670580984
+      }
+    ],
+    "2.10 实现外键可空性与引用校验组件": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795669670283
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795670590855
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795670676275
+      }
+    ],
+    "3.1 实现认证与权限校验": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795669670468
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795670682125
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795670908330
+      }
+    ],
+    "3.3 实现系统参数服务": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795669670604
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795670682567
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795670908882
+      }
+    ],
+    "4.1 实现组织、部门、用户服务": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795669670767
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795671239083
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795671536825
+      }
+    ],
+    "4.2 实现项目角色、权限点与项目成员服务": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795669670988
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795671559104
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795671764056
+      }
+    ],
+    "5. Checkpoint - 基础层验证": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795669671135
+      }
+    ],
+    "6.1 实现状态配置服务": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795669671270
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795671779809
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795672115080
+      }
+    ],
+    "6.4 实现流转规则配置服务": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795669671424
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795672123494
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795680872461
+      }
+    ],
+    "6.6 实现 Status_Engine 与固定枚举状态机": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795669671772
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795680967699
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795681355471
+      }
+    ],
+    "6.11 实现项目枚举项服务": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795669672647
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795671777461
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795672115513
+      }
+    ],
+    "7. Checkpoint - Status_Engine 验证": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795669672745
+      }
+    ],
+    "8.1 实现项目服务与默认配置复制": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795669672838
+      }
+    ],
+    "8.3 实现迭代、模块、环境服务": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795669672942
+      }
+    ],
+    "8.7 实现发布服务": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795669673056
+      }
+    ],
+    "9.1 实现 RACI 责任分配服务": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795669673197
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795672123248
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795680872631
+      }
+    ],
+    "9.3 实现工单服务": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795669673424
+      }
+    ],
+    "9.5 实现需求与需求关联服务": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795669673546
+      }
+    ],
+    "9.7 实现故事服务": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795669673682
+      }
+    ],
+    "9.10 实现任务服务": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795669673806
+      }
+    ],
+    "9.14 实现工时服务": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795669673919
+      }
+    ],
+    "9.18 实现测试用例与执行记录服务": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795669674035
+      }
+    ],
+    "9.21 实现缺陷服务": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795669674165
+      }
+    ],
+    "9.25 实现测试报告服务": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795669674266
+      }
+    ],
+    "9.27 实现备注与标签服务": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795669674376
+      }
+    ],
+    "9.29 实现项目成员移出流程": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795669674484
+      }
+    ],
+    "10. Checkpoint - 业务对象验证": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795669674595
+      }
+    ],
+    "11.1 实现故事版本与快照基础能力": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795669674708
+      }
+    ],
+    "11.4 实现发起变更与完成变更": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795669674828
+      }
+    ],
+    "11.7 实现离开变更、关闭级联、任务确认与版本标识": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795669674930
+      }
+    ],
+    "12. Checkpoint - Change_Service 验证": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795669675032
+      }
+    ],
+    "13.1 实现附件配置的版本化管理": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795669675139
+      }
+    ],
+    "13.3 实现附件上传与存储": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795669675249
+      }
+    ],
+    "13.5 实现 Markdown 内嵌引用解析、绑定与渲染": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795669675357
+      }
+    ],
+    "13.9 实现未绑定附件清理任务": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795669675466
+      }
+    ],
+    "14.1 实现 Operation_Logger": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795669675583
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795672123994
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795680872111
+      }
+    ],
+    "14.4 实现归档策略与 Archive_Job": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795669675685
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795680967852
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795681355684
+      }
+    ],
+    "14.7 实现操作日志查询路由": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795669675802
+      }
+    ],
+    "15.1 实现通知规则与模板配置服务": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795669675901
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795672124742
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795680872290
+      }
+    ],
+    "15.6 实现 Notification_Engine": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795669676022
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795680968001
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795681356228
+      }
+    ],
+    "16.1 接线领域事件与横切引擎": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795669676141
+      }
+    ],
+    "16.2 补全 REST Controller 与统一错误映射": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795669676247
+      }
+    ],
+    "17. Final Checkpoint - 全量验证": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795669676355
+      }
+    ],
+    "1. 工程骨架与数据库迁移": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795670676394
+      }
+    ],
+    "3. 权限与系统参数": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795670909116
+      }
+    ],
+    "1.5 编写迁移集成测试": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795670981829
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795671008617
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795671225301
+      }
+    ],
+    "2.2 编写属性测试:乐观锁更新与冲突拒绝": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795670981956
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795671008364
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795671226150
+      }
+    ],
+    "2.4 编写属性测试:只追加表拒绝任何修改与删除": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795670982358
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795671008860
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795671224765
+      }
+    ],
+    "2.6 编写属性测试:逻辑删除保留数据且唯一性仅在未删除范围内生效": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795670983116
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795671228162
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795671531946
+      }
+    ],
+    "2.7 编写属性测试:级联软删除的原子性": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795670983614
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795671232737
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795671531235
+      }
+    ],
+    "2.9 编写属性测试:JSON 字段往返一致性与非法输入拒绝": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795670984446
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795671009833
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795671227711
+      }
+    ],
+    "2.11 编写属性测试:外键可空性白名单": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795670985222
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795671010382
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795671227325
+      }
+    ],
+    "3.2 编写属性测试:基于权限点的操作门禁": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795670986136
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795671237050
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795671533129
+      }
+    ],
+    "3.4 编写属性测试:系统参数范围校验与生效时点": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795670987122
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795671238665
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795671535144
+      }
+    ],
+    "2. 通用数据约定": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795671226715
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795671229117
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795671234837
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795671235781
+      }
+    ],
+    "4.3 编写属性测试:密码只存哈希且从不回显": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795671537675
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795671778772
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795672115777
+      }
+    ],
+    "4.4 编写属性测试:停用用户的登录、通知与历史保留": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795671538811
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795671780761
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795672116655
+      }
+    ],
+    "6.2 编写属性测试:状态配置的初始态与 DONE 态数量不变量": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795671539838
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795672125519
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795680873065
+      }
+    ],
+    "6.3 编写属性测试:状态的停用与删除限制": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795671540999
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795680882751
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795680957018
+      }
+    ],
+    "6.5 编写属性测试:流转配置的唯一性、自环与跨类型校验": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795671542139
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795680883060
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795680956876
+      }
+    ],
+    "6.7 编写属性测试:有限状态机的白名单流转": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795671543580
+      }
+    ],
+    "6.8 编写属性测试:状态类别驱动的关闭字段不变量": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795671544583
+      }
+    ],
+    "6.9 编写属性测试:状态流转与 Status_Log 的原子性与码值快照": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795671545962
+      }
+    ],
+    "6.10 编写属性测试:REQUIRE_CHILDREN_DONE 与 REQUIRE_NO_OPEN_BUG 语义": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795671546834
+      }
+    ],
+    "6.12 编写属性测试:枚举项编码不可变与业务写入校验": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795671548036
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795680882915
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795680957495
+      }
+    ],
+    "6.13 编写属性测试:枚举项停用历史保留、删除保护与最少启用项": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795671548974
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795680883323
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795680958262
+      }
+    ],
+    "6.14 编写属性测试:枚举项按 SORT_NO 排序": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795671550276
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795680883949
+      },
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795680958774
+      }
+    ],
+    "4. 组织、用户、角色与项目成员": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795671764948
+      }
+    ],
+    "6. 状态配置、枚举与 Status_Engine": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795681356050
+      }
+    ],
+    "15. Notification_Engine": [
+      {
+        "executionId": "36794517-7afb-48fb-a4cc-a8b6ffbfc567",
+        "chatSessionId": "sess_80d52708-9808-4426-a700-bf5fec406480",
+        "timestamp": 1795681356407
+      }
+    ]
+  }
+}

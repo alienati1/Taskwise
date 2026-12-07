@@ -1,0 +1,28 @@
+spring:
+  application:
+    name: taskwise
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/taskwise}
+    username: ${DB_USER:taskwise}
+    password: ${DB_PASSWORD:taskwise}
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+  flyway:
+    enabled: true
+
+taskwise:
+  security:
+    jwt:
+      # 必须通过环境变量 JWT_SECRET 提供,至少 32 字节;不提供默认值,缺失时启动失败。
+      secret: ${JWT_SECRET:}
+      ttl-minutes: ${JWT_TTL_MINUTES:120}
+  archive:
+    # 归档任务每天 02:00 运行。ORG 表没有时区列,统一使用该时区解释 02:00(需求 23.3)。
+    zone: ${ARCHIVE_ZONE:Asia/Shanghai}
+    cron: ${ARCHIVE_CRON:0 0 2 * * *}
+    scheduler-enabled: ${ARCHIVE_SCHEDULER_ENABLED:true}
+  notify:
+    # Webhook Secret 的 AES-GCM 密钥,Base64(16/24/32 字节),通过环境变量 NOTIFY_SECRET_KEY 提供;不设默认值。
+    secret-key: ${NOTIFY_SECRET_KEY:}
